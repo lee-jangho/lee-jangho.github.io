@@ -1,3 +1,12 @@
+- id: 86
+  year: 2026
+  authors: Lee, S., Jeon, J., & Lee, J. H.
+  title: 'Multimodal GenAI for communicative language teaching: Gemini Live'
+  journal: TESOL Journal
+  volume: '17'
+  issue: '4'
+  pages: e70155
+  url: https://doi.org/10.1002/tesj.70155
 - id: 85
   year: 2026
   authors: Lee, H., & Lee, J. H.
@@ -85,7 +94,7 @@
   journal: RELC Journal
   volume: '57'
   issue: '3'
-  pages: 606–616
+  pages: 601–616
   url: https://doi.org/10.1177/00336882251326284
 - id: 75
   year: 2025
